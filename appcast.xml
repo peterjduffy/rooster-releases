@@ -6,6 +6,24 @@
     <description>Updates for Rooster, the Mac video editor.</description>
     <language>en</language>
     <item>
+      <title>Rooster 1.12.0</title>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <sparkle:version>55</sparkle:version>
+      <sparkle:shortVersionString>1.12.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>Rooster 1.12.0 adds three looks for the face on camera - Skin Smoothing, Portrait Lighting and Uplighting - and a thumbnail maker that lifts you out of your best frame and sets your title around you.</p>
+        <p>A new Publish card in Improve writes the title, description and chapters when you press Write, and one export can now save the video and its YouTube subtitle file side by side.</p>
+        <h3>New</h3>
+        <ul><li>Skin Smoothing softens the skin on the face and keeps the eyes, brows and lips sharp.</li><li>Portrait Lighting lights the speaker&apos;s face and dims the room behind them.</li><li>Uplighting brightens dim footage, lifting the speaker more than the room.</li><li>The three looks are in the Visual effects &quot;+&quot;, the canvas Effects menu and Improve, each with a Strength slider.</li><li>Make a thumbnail, in Improve&apos;s Publish card, suggests six frames, lifts you out with a sticker outline, sets your title in one of four templates and saves to Downloads.</li><li>With your own OpenAI key, a thumbnail&apos;s background can be generated from its title. It never draws people.</li><li>The Publish card writes the title, description and chapters when you press Write, as editable fields with Copy and Write again.</li><li>With your own OpenAI key, ChatGPT writes the notes, including a post title.</li><li>The Export sheet&apos;s &quot;Also save subtitles (.srt)&quot; switch saves the subtitle file beside the video with the same name, ready for YouTube Studio.</li><li>Right-clicking a zoom on the timeline offers Remove Zoom.</li></ul>
+        <h3>Improved</h3>
+        <ul><li>The Export sheet is split into Video, Audio, Subtitles and Transcript tabs.</li><li>A subtitle file is laid out on its own, with characters per line, lines per caption and optional speaker names.</li><li>Subtitle files no longer flash a short card for a word broken off a sentence.</li><li>The Captions panel&apos;s Customize style button opens the style controls in place, and its header names only the style.</li><li>The Background band says Hidden when the recording covers the whole canvas, and points to Green Screen.</li><li>A zoom&apos;s Centre on grid outlines the part of the picture it keeps and says where it is aimed.</li><li>The chat points at the looks&apos; rows in Improve when you ask for smoother skin or better lighting.</li><li>The automatic install box starts ticked when Rooster first asks about checking for updates.</li></ul>
+        <h3>Fixed</h3>
+        <ul><li>The timeline&apos;s Script lane shows the same kept words as the script after a cut inside a word.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/peterjduffy/rooster-releases/releases/download/v1.12.0/Rooster-1.12.0.dmg" length="42056068" type="application/octet-stream" sparkle:edSignature="JKfYjcg6kpXM904ExdvW+AW3uHk1iLGzdEZd4f9nhMcE/o+i0vVdygJPOlPN0bMLa1AUVhJHdIsbWeZifptKDw==" />
+    </item>
+    <item>
       <title>Rooster 1.11.7</title>
       <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
       <sparkle:version>54</sparkle:version>
