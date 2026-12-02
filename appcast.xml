@@ -6,6 +6,24 @@
     <description>Updates for Rooster, the Mac video editor.</description>
     <language>en</language>
     <item>
+      <title>Rooster 1.13.0</title>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <sparkle:version>56</sparkle:version>
+      <sparkle:shortVersionString>1.13.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>Rooster 1.13.0 brings your brand into every video. Save your colours and logo in the Brand Kit, pick them from any colour well, and apply the kit to a project you have already started.</p>
+        <p>The thumbnail maker gets a window of its own with a contact sheet, finer controls and saving beside your export, and the timeline gains a Blade, slip, nudge and splitting on every lane.</p>
+        <h3>New</h3>
+        <ul><li>Settings &gt; Brand Kit keeps up to six brand colours, shown first in every colour well and in the Word Colour menu.</li><li>Add Logo Colours offers your saved logo&apos;s main colours as brand colours.</li><li>File &gt; Apply Brand Kit… restyles an open project&apos;s captions, titles and lower thirds and adds your logo, as one undo step.</li><li>Connected AI apps can apply the Brand Kit too.</li><li>The thumbnail opens in its own window, with feed previews in light, dark and phone sizes.</li><li>Pick from a contact sheet of twelve different thumbnails and tick up to three to save as A, B and C.</li><li>Refine a thumbnail with Punch, Your size, Text size and Darken, with its own undo.</li><li>Save as My Style, use your own image as the background, or Save Cutout or Save Layers to finish in another app.</li><li>The thumbnail is kept with the project and shown at the head of the timeline.</li><li>The Export sheet can save the thumbnail beside the video with the same name.</li><li>The Brand thumbnail style and its Colour row use your brand colours.</li><li>The timeline Blade (B) cuts where you click, with a line showing where the cut will land. Shift-click cuts every lane.</li><li>Scenes &gt; Split All Lanes (Shift-Command-B) cuts every clip under the playhead.</li><li>Split and Command-B now cut the selected B-roll, title, music or sound clip.</li><li>Comma and full stop nudge the selected B-roll, title, music or sound clip one frame, ten with Shift.</li><li>An Option-Command drag slips a B-roll, music or sound clip to play a different part of its file.</li><li>Trim leftover sound, on a cut in the script, trims a stray sound left at the join.</li></ul>
+        <h3>Improved</h3>
+        <ul><li>A cut from the script that lands on a word&apos;s timing now moves to the quietest point nearby, so fewer joins click.</li><li>After an update, the speech model gets ready in the background instead of at the first transcription.</li><li>The thumbnail keeps its title and face clear of YouTube&apos;s duration badge.</li><li>Skin Smoothing with the lighting looks plays faster at 4K.</li></ul>
+        <h3>Fixed</h3>
+        <ul><li>Selecting the whole script and deleting it works when the page holds an unclear mark.</li><li>Splitting a music clip with a fade no longer dips the sound at the cut.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/peterjduffy/rooster-releases/releases/download/v1.13.0/Rooster-1.13.0.dmg" length="43026498" type="application/octet-stream" sparkle:edSignature="KIKzpT04xqjHaXA/9LFrYGzOxDoF6Tjx4j4McLYUzPvobefZqieZ9M8VFr8UIO+EY2/eB5GOZ6jT0qDUt300AQ==" />
+    </item>
+    <item>
       <title>Rooster 1.12.0</title>
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
       <sparkle:version>55</sparkle:version>
