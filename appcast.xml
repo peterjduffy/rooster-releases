@@ -6,6 +6,21 @@
     <description>Updates for Rooster, the Mac video editor.</description>
     <language>en</language>
     <item>
+      <title>Rooster 1.13.1</title>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <sparkle:version>57</sparkle:version>
+      <sparkle:shortVersionString>1.13.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>Rooster 1.13.1 tidies the timeline&apos;s transport bar, gives the Brand Kit a brand font, and makes the Improve panel&apos;s thumbnail row the way into the Thumbnail window.</p>
+        <h3>New</h3>
+        <ul><li>Settings &gt; Brand Kit has a Brand font row for new titles, lower thirds and chapter cards.</li><li>A brand font chosen alone changes only the typeface, so each title keeps its own weight and colour.</li><li>With no brand colours saved yet, the thumbnail&apos;s Colour row starts with an Add Brand Colours swatch that opens Settings on Brand Kit.</li></ul>
+        <h3>Improved</h3>
+        <ul><li>The transport bar groups everything that cuts on the left: the Select/Blade switch and Split. Play stays in the middle, and the zoom and timeline toggle sit on the right.</li><li>Split has its own icon, so it no longer looks like the Blade.</li><li>The Improve panel&apos;s thumbnail section shows the preview and one button, Make Thumbnail or Edit Thumbnail, which opens the Thumbnail window. Click the preview to open it on Refine.</li><li>The thumbnail styles are named Cinematic, Bold, Headline and Branded, with a caption under each tile.</li><li>The Publish card&apos;s buttons are full width and bordered, so they no longer outweigh the rest of the panel.</li><li>In the Thumbnail window, Custom beside an adjusted style is plain text, so it no longer looks like a button.</li><li>Brand Kit is second in Settings, after AI.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/peterjduffy/rooster-releases/releases/download/v1.13.1/Rooster-1.13.1.dmg" length="44081283" type="application/octet-stream" sparkle:edSignature="WWV8FA9BT+V2yjG+02wuJBxCbQHtgFunIepHf/FZWCOh/LBY1n5se6KdC26pSFvAzPFxXSVSrAN4WakH71frDQ==" />
+    </item>
+    <item>
       <title>Rooster 1.13.0</title>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <sparkle:version>56</sparkle:version>
