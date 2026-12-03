@@ -6,6 +6,23 @@
     <description>Updates for Rooster, the Mac video editor.</description>
     <language>en</language>
     <item>
+      <title>Rooster 1.13.3</title>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <sparkle:version>59</sparkle:version>
+      <sparkle:shortVersionString>1.13.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>Rooster 1.13.3 lets you correct the transcript across a sentence break, so &quot;Mac. There&apos;s&quot; can become &quot;Mac, there&apos;s&quot; in one step. Portrait Lighting no longer leaves a bright fringe round hair, and a vertical video gets a thumbnail made for the Shorts shelf.</p>
+        <h3>New</h3>
+        <ul><li>Correct, Remove from transcript and Find&apos;s Correct now work on words that run across a sentence break, as one step that one Undo takes back.</li><li>In Correct mode you can type over the space between two sentences, such as turning a full stop into a comma.</li><li>A new thumbnail background, the frame as it is, draws the chosen frame sharp and uncut, title clear of the face. A vertical video&apos;s first thumbnail starts with it.</li><li>For a vertical video, the Thumbnail window previews the thumbnail on the Shorts shelf, and keeps its title clear of the shelf&apos;s crop.</li></ul>
+        <h3>Improved</h3>
+        <ul><li>Portrait Lighting no longer draws a bright fringe where hair and ears meet the wall, and no longer turns near-white hair pure white.</li><li>The canvas casts a soft shadow under the picture, so a white slide or screenshot keeps a visible edge.</li><li>A right-click beside a cut mark in the script opens the cut&apos;s menu, without having to land exactly on the mark.</li></ul>
+        <h3>Fixed</h3>
+        <ul><li>A tap of B on the timeline now keeps the Blade on.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/peterjduffy/rooster-releases/releases/download/v1.13.3/Rooster-1.13.3.dmg" length="43197980" type="application/octet-stream" sparkle:edSignature="NITJubDB/fO2WvfQt/xHRGl9bwvwAppMk8SVeRPSwWWSlSOw8FSn7KyTnoIcot5wIAkKSxIso5WKzGBkgsXEAw==" />
+    </item>
+    <item>
       <title>Rooster 1.13.2</title>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
       <sparkle:version>58</sparkle:version>
