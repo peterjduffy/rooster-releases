@@ -6,6 +6,21 @@
     <description>Updates for Rooster, the Mac video editor.</description>
     <language>en</language>
     <item>
+      <title>Rooster 1.13.2</title>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <sparkle:version>58</sparkle:version>
+      <sparkle:shortVersionString>1.13.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>Rooster 1.13.2 puts the thumbnail&apos;s backgrounds a click away and keeps the title readable on whichever one you choose.</p>
+        <h3>New</h3>
+        <ul><li>The Thumbnail window&apos;s Background row shows its choices as swatches: the style&apos;s own, your room blurred, your brand colours, yellow, dark blue and black.</li><li>More Backgrounds holds Your Image… and any brand colours that don&apos;t fit the row.</li></ul>
+        <h3>Improved</h3>
+        <ul><li>On a background you choose, or with Darken raised, a white or near-black title switches to whichever reads better, so Bold turns white on dark blue or black.</li><li>A highlight colour that would vanish on a chosen or darkened background gains an outline, and keeps the colour you picked.</li><li>The thumbnail&apos;s Colour row is now called Highlight, since it colours the title&apos;s last line.</li><li>The Thumbnail window&apos;s Save button is now Export, as it writes a PNG to Downloads. The thumbnail still keeps itself with the project.</li><li>The More menu offers Export Cutout and Export Layers, and no longer repeats the Export button.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/peterjduffy/rooster-releases/releases/download/v1.13.2/Rooster-1.13.2.dmg" length="44122316" type="application/octet-stream" sparkle:edSignature="sSqvR2oBbvwcvI4LpZopGKZF3W4g8ZGV5Ax6ZA5rI4HzLOXeWp+Gv7bZRcE7pei/d1mtdLnmItL/28Bfv609Cw==" />
+    </item>
+    <item>
       <title>Rooster 1.13.1</title>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <sparkle:version>57</sparkle:version>
