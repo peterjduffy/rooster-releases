@@ -6,6 +6,22 @@
     <description>Updates for Rooster, the Mac video editor.</description>
     <language>en</language>
     <item>
+      <title>Rooster 1.14.0</title>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <sparkle:version>60</sparkle:version>
+      <sparkle:shortVersionString>1.14.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>Rooster 1.14.0 rebuilds Eye Contact. It now redraws your eyes so you look into the lens while you read, and it does the work on your Mac. Green Screen no longer makes you wait: the cut-out plays on the canvas at once.</p>
+        <p>Screen recordings are captured at up to 60 frames a second, and a Smoothed pointer keeps its real shape.</p>
+        <h3>New</h3>
+        <ul><li>Eye Contact redraws the eyes to look into the lens. It applies at once and corrects the recording in the background, with progress and time left on its row.</li><li>Eye Contact downloads its model, about 260 MB, the first time you use it. Your recording stays on your Mac.</li><li>An export started while Eye Contact is still working waits for it, shows how far along it is, and then starts by itself.</li><li>An Eye Contact made in an earlier Rooster still plays, and its row offers to make it again the new way.</li><li>Screen recordings are captured at up to 60 frames a second. A Frame rate picker in the recorder&apos;s Capture section sets 30.</li><li>A Smoothed pointer keeps the shape it had on screen, such as the text cursor or the pointing hand.</li></ul>
+        <h3>Improved</h3>
+        <ul><li>Green Screen applies at once with no sheet, and the canvas plays the cut-out while it is being made.</li><li>Green Screen&apos;s edge - Crisp, Natural or Soft - is now changed from its row, as one step you can undo.</li><li>An export started while Green Screen is being made waits for it, then starts by itself.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/peterjduffy/rooster-releases/releases/download/v1.14.0/Rooster-1.14.0.dmg" length="43874508" type="application/octet-stream" sparkle:edSignature="o/hvbFUpo2CrnF546UWx4BcgvcR6GrJTSbX2yHnur9gyhAX+q5E2fQpi68ilEvsgp+OssiRWr/EIhtNRruRDBw==" />
+    </item>
+    <item>
       <title>Rooster 1.13.3</title>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
       <sparkle:version>59</sparkle:version>
