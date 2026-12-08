@@ -6,6 +6,24 @@
     <description>Updates for Rooster, the Mac video editor.</description>
     <language>en</language>
     <item>
+      <title>Rooster 1.14.1</title>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <sparkle:version>62</sparkle:version>
+      <sparkle:shortVersionString>1.14.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>Rooster 1.14.1 makes Eye Contact ready when you press it. Rooster prepares it in the background for recent camera recordings, and a press shows corrected eyes on the frame you are looking at within a few seconds.</p>
+        <p>Thumbnails draw a cleaner edge round the speaker.</p>
+        <h3>New</h3>
+        <ul><li>Rooster prepares Eye Contact for recent camera recordings while the Mac is plugged in and idle, so a press on a prepared recording shows corrected eyes almost at once.</li><li>Settings &gt; AI has a switch, Prepare Eye Contact in the background, on by default. Storage lists the prepared work and can empty it.</li><li>Eye Contact&apos;s model downloads in the background once a project with a person on camera is open, so a press no longer waits for it.</li></ul>
+        <h3>Improved</h3>
+        <ul><li>Pressing Eye Contact shows the corrected frame under the paused playhead within a few seconds, before the stretch around it has been made.</li><li>Eye Contact works outwards from the playhead, and an export or the project in front takes its turn first.</li><li>The Cinematic thumbnail style no longer draws a white outline round the speaker. Its Outline switch still adds one.</li></ul>
+        <h3>Fixed</h3>
+        <ul><li>The white outline round a thumbnail&apos;s speaker no longer looks cloudy on either side.</li><li>A thumbnail without an outline no longer shows a halo in the wall&apos;s colour round the speaker.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/peterjduffy/rooster-releases/releases/download/v1.14.1/Rooster-1.14.1.dmg" length="44150086" type="application/octet-stream" sparkle:edSignature="FaitPVC14zmM1SU6OHdTNcsvOdqQRtLbPv8EkcSHsEkjXe++HNUytqZdp94x6pmKdFMQwPUBund708YImboBBg==" />
+    </item>
+    <item>
       <title>Rooster 1.14.0</title>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <sparkle:version>60</sparkle:version>
