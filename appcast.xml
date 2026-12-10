@@ -6,6 +6,24 @@
     <description>Updates for Rooster, the Mac video editor.</description>
     <language>en</language>
     <item>
+      <title>Rooster 1.14.2</title>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <sparkle:version>63</sparkle:version>
+      <sparkle:shortVersionString>1.14.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>Rooster 1.14.2 makes editing by the script quicker and steadier. A cut has a simpler bar, you can step through every cut in a recording, and the page stays where it was after an edit.</p>
+        <p>Deleting words in the script also leaves a cleaner join.</p>
+        <h3>New</h3>
+        <ul><li>Scenes &gt; Next Cut (⌃⌘.) and Previous Cut (⌃⌘,) step through the cuts, as do two arrows in the script&apos;s header. Each step raises the cut&apos;s bar and plays it.</li><li>Space plays and pauses while the script has the keyboard.</li><li>Hovering a cut mark in the script names the words it removed.</li></ul>
+        <h3>Improved</h3>
+        <ul><li>A cut&apos;s bar is three buttons: Restore, Smooth and Fine-tune. Trim leftover moved to a card beside the range Fine-tune draws on the timeline.</li><li>The cut mark in the script is darker and bolder, and a click just beside it lands on it.</li><li>Deleting words in the script takes the deleted word&apos;s leftover tail where a gap follows it, and keeps one natural pause at the join.</li><li>Typing a letter on the script outside Correct mode now does nothing, where it used to raise a notice that pushed the text down.</li><li>Fine-tune keeps the cut&apos;s line in view when it opens the timeline.</li></ul>
+        <h3>Fixed</h3>
+        <ul><li>The script no longer jumps to a different place after a delete, cut, restore, correction, paste, Undo or Redo.</li><li>Shortening a long pause that sits beside another cut no longer leaves a sliver of silence playing between two cuts.</li><li>Cancelling an export no longer shows an error.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/peterjduffy/rooster-releases/releases/download/v1.14.2/Rooster-1.14.2.dmg" length="44285149" type="application/octet-stream" sparkle:edSignature="BGh8JCH1brazyFQ6OX2fu4ocqwirVUjhaIbCdA5r7rIi9Bl+1MuoKr0jZhDqL3lOOxudPkripRqWsWJR5KK5Aw==" />
+    </item>
+    <item>
       <title>Rooster 1.14.1</title>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <sparkle:version>62</sparkle:version>
