@@ -6,6 +6,24 @@
     <description>Updates for Rooster, the Mac video editor.</description>
     <language>en</language>
     <item>
+      <title>Rooster 1.14.3</title>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <sparkle:version>64</sparkle:version>
+      <sparkle:shortVersionString>1.14.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>Rooster 1.14.3 makes Remove retakes catch more of what you said twice, and keeps more of your script on screen while the timeline is open.</p>
+        <p>Eye Contact is steadier while it works, and brand colours are quicker to set up.</p>
+        <h3>New</h3>
+        <ul><li>Remove retakes offers a whole run-through that you said again as one retake, and keeps the last try.</li><li>Settings &gt; Brand Kit takes brand colours typed or pasted as a list of hex codes.</li><li>The thumbnail sheet&apos;s first options use your brand colours when you have saved some.</li></ul>
+        <h3>Improved</h3>
+        <ul><li>Remove retakes hears a restart that opens with a word such as Actually, as in &quot;Actually, let me say that again&quot;.</li><li>A long cut on an Improve review card shows its first and last words in place of every word.</li><li>With the timeline open, the script keeps more lines in a small window.</li><li>At a close zoom the timeline&apos;s waveform shows where each word ends, and a loud stretch draws at its full height.</li><li>Eye Contact&apos;s time left counts down steadily.</li><li>The bar over selected words in the script matches a cut&apos;s bar, and moves controls into More when room is short.</li></ul>
+        <h3>Fixed</h3>
+        <ul><li>Remove retakes no longer cuts a list of questions that you read out and then answer one by one.</li><li>Eye Contact no longer covers the picture with an Updating preview card when it finishes a stretch while paused.</li><li>The timeline no longer draws empty space under its last lane.</li><li>A brand colour typed as a hex code in the Colors window is stored as that exact colour.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/peterjduffy/rooster-releases/releases/download/v1.14.3/Rooster-1.14.3.dmg" length="44327893" type="application/octet-stream" sparkle:edSignature="uZMHFzaedpbdg7LIMhFJKBiqz8/H6SgJb+aKfy98asDFjgfqgtAc/9RbsVQZMpS9wZbklnHYmu53MGgI+iacAg==" />
+    </item>
+    <item>
       <title>Rooster 1.14.2</title>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <sparkle:version>63</sparkle:version>
