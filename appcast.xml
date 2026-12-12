@@ -6,6 +6,19 @@
     <description>Updates for Rooster, the Mac video editor.</description>
     <language>en</language>
     <item>
+      <title>Rooster 1.14.4</title>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <sparkle:version>65</sparkle:version>
+      <sparkle:shortVersionString>1.14.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>Rooster 1.14.4 fixes video that came out darker than the camera recorded it. It affected cameras such as the Elgato Facecam Pro. Re-exporting an older landscape recording from one comes out lighter.</p>
+        <h3>Fixed</h3>
+        <ul><li>Video from cameras such as the Elgato Facecam Pro no longer previews or exports darker than it plays in QuickTime.</li><li>Turning on Eye Contact, captions or a border no longer darkens that video in the editor.</li><li>A new portrait or square recording from one of those cameras keeps the camera&apos;s brightness. Ones already recorded stay as they are.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/peterjduffy/rooster-releases/releases/download/v1.14.4/Rooster-1.14.4.dmg" length="44329314" type="application/octet-stream" sparkle:edSignature="YqcNsRIGQ5ALm9CbY+hsH5NKqubTNN9PtOvPEOzNTSwkdIPzPc3BFBguSOCNPuXObbS5v9H2GhnndCynBTWXAA==" />
+    </item>
+    <item>
       <title>Rooster 1.14.3</title>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <sparkle:version>64</sparkle:version>
