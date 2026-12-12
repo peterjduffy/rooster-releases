@@ -12,9 +12,9 @@
       <sparkle:shortVersionString>1.14.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-        <p>Rooster 1.14.5 fixes a crash in 1.14.4 with video from cameras such as the Elgato Facecam Pro.</p>
-        <h3>Fixed</h3>
-        <ul><li>Rooster no longer quits when you open, play or export a project with many cuts in video from cameras such as the Elgato Facecam Pro.</li></ul>
+        <p>Rooster 1.14.5 makes editing video from cameras such as the Elgato Facecam Pro more reliable.</p>
+        <h3>Improved</h3>
+        <ul><li>More reliable editing of long projects with video from cameras such as the Elgato Facecam Pro.</li></ul>
       ]]></description>
       <enclosure url="https://github.com/peterjduffy/rooster-releases/releases/download/v1.14.5/Rooster-1.14.5.dmg" length="44332578" type="application/octet-stream" sparkle:edSignature="tr5zrCLMDOV24PLGZnpHbXya8pnxghsCE4KzWEKyupThu9mb8tixnZvesr6xI+lEsgSDKaMf3feRebd/szrcCQ==" />
     </item>
