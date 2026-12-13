@@ -6,6 +6,21 @@
     <description>Updates for Rooster, the Mac video editor.</description>
     <language>en</language>
     <item>
+      <title>Rooster 1.14.6</title>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <sparkle:version>67</sparkle:version>
+      <sparkle:shortVersionString>1.14.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>Rooster 1.14.6 brings Eye Contact back to the earlier correction, with its strength setting. It also offers Green Screen where your room would cover a picture, and a short video now covers its whole scene.</p>
+        <h3>Improved</h3>
+        <ul><li>Eye Contact is back to the earlier correction, with Subtle, Balanced and Strong. A correction made in 1.14 keeps playing until you make it again.</li><li>Rooster offers Green Screen when you choose Corner and your room would cover the picture, and from a scene&apos;s Background.</li><li>A cut-out speaker in Corner stands with their body in the corner, and stays in the corner when Green Screen is switched on or off.</li><li>The Media rail says what Add as new layer and Cover this scene will do before you press, and names the scenes a file plays in.</li><li>The Media rail lists the files you added, not the ones Rooster makes.</li></ul>
+        <h3>Fixed</h3>
+        <ul><li>A video shorter than the scene it covers now holds its last frame to the end of the scene, instead of leaving the speaker over black.</li><li>Cover this scene keeps the speaker in front in a scene laid out as Corner, Media or Picture.</li><li>Choosing a layer at the start of a scene selects that scene&apos;s clip, so an effect applied to This scene lands on it.</li><li>Undoing Green Screen brings its offer back.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/peterjduffy/rooster-releases/releases/download/v1.14.6/Rooster-1.14.6.dmg" length="44505464" type="application/octet-stream" sparkle:edSignature="0nShjXb2ni/cdfAj234Pd31cCXT0ChyWWpSjRj/P190r+rHPMmoJOtdHkLkUG7G8i+J8DBq7+9TwhdLNg7ssAw==" />
+    </item>
+    <item>
       <title>Rooster 1.14.5</title>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
       <sparkle:version>66</sparkle:version>
