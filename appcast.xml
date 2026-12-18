@@ -6,6 +6,22 @@
     <description>Updates for Rooster, the Mac video editor.</description>
     <language>en</language>
     <item>
+      <title>Rooster 1.14.7</title>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <sparkle:version>68</sparkle:version>
+      <sparkle:shortVersionString>1.14.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>Rooster 1.14.7 brings a new Eye Contact. It reads your whole take before correcting it and softens the jump back at each new line of a script, so reading line by line shows less. A deliberate look away or a blink stays as you did it. It takes longer to prepare than before, and there is no strength to choose.</p>
+        <p>Recordings now save to Movies instead of Downloads, a short video can loop to fill its scene, and the Elements rail gains its first animated graphic, Key phrase.</p>
+        <h3>New</h3>
+        <ul><li>Key phrase, in the Elements rail, puts a few of the speaker&apos;s words on a card beside them, with a highlighter swipe across one word as it is said.</li><li>A video shorter than the scene it covers can play once, loop or freeze on its last frame, from the cover notice or the clip&apos;s Play row.</li><li>On macOS 27, with your own Claude or ChatGPT key, choose the chat&apos;s model and how much it thinks, from the menu under the message field or Settings &gt; AI.</li><li>On macOS 27, Annotate marks a box, a drawing or a layer on the picture for the chat. With Claude or ChatGPT, that frame&apos;s still may be sent.</li></ul>
+        <h3>Improved</h3>
+        <ul><li>Eye Contact softens the jump back at each new line of a script, and leaves a real look away or a blink alone.</li><li>A correction made by an earlier Eye Contact keeps playing, and its row offers to make it again with the new one.</li><li>New recordings save to the Rooster folder in Movies, unless you chose another folder. Recordings in Downloads move there once, and your projects follow them.</li><li>Media, Corner and Picture apply to a scene with no picture yet, leaving an empty panel to fill, instead of asking for a file first.</li><li>The rail now leads with Chat, then Elements and Improve, and on macOS 27 the editor first opens on Chat.</li><li>A finished export says where it was saved, with Show in Finder, and the Dock icon bounces if Rooster is in the background.</li><li>Moved or missing files get a one-line notice. A moved file is followed without asking, and a recording in the Trash offers Put Back or Show in Finder.</li><li>In Camera mode, Mac video effects, including Edge Light on macOS 26.2 and later, open from a button on the live picture.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/peterjduffy/rooster-releases/releases/download/v1.14.7/Rooster-1.14.7.dmg" length="46199206" type="application/octet-stream" sparkle:edSignature="YN9Ss3KlVdmY1a//401EM2fIgAnxspRXigYgqT19V+viqqT/hlckpfmgMJs/JiiZhydSPJ0ZQQK+Ml0CE3e5Aw==" />
+    </item>
+    <item>
       <title>Rooster 1.14.6</title>
       <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
       <sparkle:version>67</sparkle:version>
