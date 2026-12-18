@@ -6,6 +6,19 @@
     <description>Updates for Rooster, the Mac video editor.</description>
     <language>en</language>
     <item>
+      <title>Rooster 1.14.8</title>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <sparkle:version>69</sparkle:version>
+      <sparkle:shortVersionString>1.14.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>Rooster 1.14.8 tidies the chat&apos;s model picker. It now opens as a card just above the message field, with each engine shown by its own mark, and the choice in use is named on a pill under the field.</p>
+        <h3>Improved</h3>
+        <ul><li>On macOS 27, the chat&apos;s model picker opens as a card above the message field, listing Apple Intelligence, Claude and ChatGPT with their marks.</li><li>The pill under the message field names the model in use. With Claude or ChatGPT, it names the thinking level too, which changes in one press from the card.</li><li>The line under Chat at the top of the rail is gone.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/peterjduffy/rooster-releases/releases/download/v1.14.8/Rooster-1.14.8.dmg" length="46272800" type="application/octet-stream" sparkle:edSignature="IudNve2iATdDPauQvHWuJ/is3gQT3xhra368L3aj6tliXo2t0ZV6l5+g6KyXwSqysLWxPni1S4SxXBt6f+pPCg==" />
+    </item>
+    <item>
       <title>Rooster 1.14.7</title>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <sparkle:version>68</sparkle:version>
