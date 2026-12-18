@@ -6,6 +6,19 @@
     <description>Updates for Rooster, the Mac video editor.</description>
     <language>en</language>
     <item>
+      <title>Rooster 1.14.9</title>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <sparkle:version>70</sparkle:version>
+      <sparkle:shortVersionString>1.14.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>Rooster 1.14.9 tells you when Claude or ChatGPT has not accepted your key, instead of going on showing that engine as connected while Apple Intelligence answers for it.</p>
+        <h3>Improved</h3>
+        <ul><li>On macOS 27, when Claude or ChatGPT refuses your key, the model picker marks that engine Key not accepted, with Fix opening Settings &gt; AI.</li><li>The pill under the message field shows a warning mark while the engine in use has a refused key.</li><li>Settings &gt; AI says a key was not accepted, in place of Connected. The mark clears when you replace the key or the engine next answers.</li><li>Connect, in the model picker, is drawn more quietly.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/peterjduffy/rooster-releases/releases/download/v1.14.9/Rooster-1.14.9.dmg" length="46289119" type="application/octet-stream" sparkle:edSignature="bs9UGZCRJnF9BOmzgkI3Mq1Ln6PJgdfNdpLXq13smA92pgfsAIMMcHYihVIto7vKOHHDzRK6nznf0gNwTm1CCA==" />
+    </item>
+    <item>
       <title>Rooster 1.14.8</title>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <sparkle:version>69</sparkle:version>
