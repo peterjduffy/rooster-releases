@@ -6,6 +6,24 @@
     <description>Updates for Rooster, the Mac video editor.</description>
     <language>en</language>
     <item>
+      <title>Rooster 1.14.10</title>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <sparkle:version>71</sparkle:version>
+      <sparkle:shortVersionString>1.14.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>Rooster 1.14.10 gives Eye Contact a Strength slider, so you decide how far it goes. At the top it softens the movement of reading from a script more than before, and the picture follows as you drag.</p>
+        <p>The editor also takes on a warmer look, and each kind of clip on the timeline has its own colour.</p>
+        <h3>New</h3>
+        <ul><li>Eye Contact has a Strength slider in Improve and in Adjust. It starts at 85%, and Rooster remembers the strength you last chose.</li><li>Each kind of clip on the timeline has its own colour, so layers, graphics, captions, music and sounds are easy to tell apart.</li><li>The teleprompter can balance short lines: where a paragraph would end on one or two words, it moves a few words down. It is on by default, in its settings.</li></ul>
+        <h3>Improved</h3>
+        <ul><li>Eye Contact reads a recording faster, using more of your Mac&apos;s cores.</li><li>An Eye Contact made by an earlier Rooster keeps playing as it was. Make again on its row gives it the slider.</li><li>On macOS 27, Apple Intelligence says what is inside an area you mark on the picture.</li><li>In the chat on Claude or ChatGPT, a zoom you ask for on a marked box goes to that box.</li><li>Annotate&apos;s bar stays off the picture where there is room.</li></ul>
+        <h3>Fixed</h3>
+        <ul><li>Undo takes back typing in the teleprompter.</li><li>Scrolling back to the top of a teleprompter script stops with the first line at the arrow.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/peterjduffy/rooster-releases/releases/download/v1.14.10/Rooster-1.14.10.dmg" length="46472990" type="application/octet-stream" sparkle:edSignature="ZChpfwDaOMphmqPT/k/C1D5k+IJjZBkbc0aUYBy1k74xgP6YrNeix5uMXwh84nGJI/QFRdF5nmNkmShuW/fsCw==" />
+    </item>
+    <item>
       <title>Rooster 1.14.9</title>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <sparkle:version>70</sparkle:version>
