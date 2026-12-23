@@ -6,6 +6,19 @@
     <description>Updates for Rooster, the Mac video editor.</description>
     <language>en</language>
     <item>
+      <title>Rooster 1.15.1</title>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <sparkle:version>73</sparkle:version>
+      <sparkle:shortVersionString>1.15.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>Rooster 1.15.1 fixes Connect. In 1.15.0, connecting Claude or ChatGPT to the chat stopped at a window of folders with nothing right to choose. That window is gone: on macOS 27 you press Connect, press Install if Claude Code or Codex is not on your Mac yet, sign in in your browser if you need to, and the chat runs on your account.</p>
+        <h3>Fixed</h3>
+        <ul><li>On macOS 27, Connect beside Claude and ChatGPT in Settings &gt; AI no longer opens a folder window, and connects the chat to your account.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/peterjduffy/rooster-releases/releases/download/v1.15.1/Rooster-1.15.1.dmg" length="47232478" type="application/octet-stream" sparkle:edSignature="EZloG59RMNQPbUwwQ9pKKEpRhTKA4m0SbR72JbBbH0gSGf/9VA525b+KSDxAByLioyiODuvEhxbX0xkR2AUqDw==" />
+    </item>
+    <item>
       <title>Rooster 1.15.0</title>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <sparkle:version>72</sparkle:version>
