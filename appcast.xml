@@ -6,6 +6,22 @@
     <description>Updates for Rooster, the Mac video editor.</description>
     <language>en</language>
     <item>
+      <title>Rooster 1.15.2</title>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <sparkle:version>74</sparkle:version>
+      <sparkle:shortVersionString>1.15.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>Rooster 1.15.2 has a cleaner look. The editor, Settings and the sheets are now one flat, neutral surface with thin lines instead of cards, and Export is the one orange button while you edit.</p>
+        <p>The project list now stays open beside your video, and the two Record buttons say which is which.</p>
+        <h3>Improved</h3>
+        <ul><li>The project list stays open when you open a project, and steps aside only when the window is too narrow for it. Hide it and it stays hidden.</li><li>The project list&apos;s Record is now called New recording, and the recorder says whether a take starts a new project or adds to the open one.</li><li>The controls under the picture are quieter, and the script has more room with the timeline open.</li><li>Settings has plain tabs, and thin lines between its sections in place of grey boxes.</li><li>In Adjust, pressing anywhere on a group&apos;s heading folds or opens it.</li><li>On macOS 27, using Rooster in the Claude app is a button of its own, Use in Claude App, in Settings &gt; AI.</li></ul>
+        <h3>Fixed</h3>
+        <ul><li>On macOS 27, Connect beside Claude finishes in Rooster and no longer opens the Claude app&apos;s extension window.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/peterjduffy/rooster-releases/releases/download/v1.15.2/Rooster-1.15.2.dmg" length="47329875" type="application/octet-stream" sparkle:edSignature="97X3Z9ECd5t32bvPtO15JmNlnQJ8XwETDpaJ9YTAIR6/DXqFKa+r2qWoMvWDXcThB0hVcvnp0Gzy2+ScWT9CCg==" />
+    </item>
+    <item>
       <title>Rooster 1.15.1</title>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <sparkle:version>73</sparkle:version>
