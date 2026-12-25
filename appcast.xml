@@ -6,6 +6,24 @@
     <description>Updates for Rooster, the Mac video editor.</description>
     <language>en</language>
     <item>
+      <title>Rooster 1.15.3</title>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <sparkle:version>75</sparkle:version>
+      <sparkle:shortVersionString>1.15.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>Rooster 1.15.3 makes the script easier to read and exports harder to get stuck. A video export whose render stops part-way now starts again by itself instead of waiting for ever.</p>
+        <p>You can also tell us when a chat reply misses: a thumbs-down under it opens Send Feedback with your request and the reply already filled in. That message goes only when you press Send.</p>
+        <h3>New</h3>
+        <ul><li>A thumbs-down under a chat reply, and a &quot;Tell us what went wrong&quot; line after a Revert, open Send Feedback already filled in.</li><li>Now and then the chat asks how it is doing. Your Bad, Fine or Good is sent as usage data, and it never asks with Share usage data off.</li></ul>
+        <h3>Improved</h3>
+        <ul><li>The script is set a little smaller with more space between its letters, so it reads more easily.</li><li>Exporting with captions burned in no longer saves a subtitle file beside the video unless you ask, so players such as VLC don&apos;t show the words twice.</li><li>An Eye Contact that Rooster 1.14 left unfinished offers Make again on its row. Exporting no longer waits for it, and tells you it covers only part of the video.</li><li>Rooster removes the model Eye Contact used in 1.14, about 260 MB, and any corrections it prepared ahead, by itself.</li></ul>
+        <h3>Fixed</h3>
+        <ul><li>A video export whose render stands still for two minutes is started again once. If it stops a second time, Rooster says so.</li><li>The script scrolls to its last word. It could stop at the foot of its pane with most of the transcript below.</li><li>Preparing Green Screen could wait for ever on one frame of a recording. Rooster now gives up on it and tries that part again.</li><li>On macOS 27, stopping a chat on your own Claude or ChatGPT account could leave it running in the background.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/peterjduffy/rooster-releases/releases/download/v1.15.3/Rooster-1.15.3.dmg" length="46802841" type="application/octet-stream" sparkle:edSignature="EOoX1ikOQpzIqSer83f474THz0SGfQNMnanse0T56ewDDoyZ4wOyTOwLm71ZDC1zyt/LIFq+OeejuxojvkYsAw==" />
+    </item>
+    <item>
       <title>Rooster 1.15.2</title>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <sparkle:version>74</sparkle:version>
