@@ -6,6 +6,22 @@
     <description>Updates for Rooster, the Mac video editor.</description>
     <language>en</language>
     <item>
+      <title>Rooster 1.15.4</title>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <sparkle:version>76</sparkle:version>
+      <sparkle:shortVersionString>1.15.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>Rooster 1.15.4 makes recordings and exports more dependable. Screen recordings keep their picture to the last moment, HDR video from an iPhone opens at the right brightness, and Green Screen&apos;s edge stays with you.</p>
+        <p>The teleprompter also remembers where you put it, and follows a script written in another language.</p>
+        <h3>Improved</h3>
+        <ul><li>The teleprompter opens where you left it, at the size you left it.</li><li>The teleprompter&apos;s Voice listens in your script&apos;s language, where macOS has a speech model for it. Without one, the script scrolls at your reading rate.</li><li>Sound exports and effects that stop part-way now start again by themselves, as video exports already did.</li><li>Cancelling an export or an effect is more reliable.</li><li>With Apply to set to All scenes, an effect that is on in only some of them says how many.</li><li>If the camera goes silent during a Screen + Camera recording, Rooster keeps recording the screen and tells you when you stop.</li><li>When a video is named after its recording, Export suggests a new name instead of the recording&apos;s own.</li><li>If a camera recording ends by itself, Help &gt; Diagnostics keeps the reason. It stays on your Mac unless you share it.</li><li>Green Screen is no longer suggested over Rooster&apos;s screen recordings, or over a video with nobody in it.</li><li>The chat no longer says it found no filler words or retakes when it couldn&apos;t look. It also names your Claude limit when your Anthropic key reaches its spend limit.</li><li>Closing a full-screen editor window is more reliable.</li></ul>
+        <h3>Fixed</h3>
+        <ul><li>A screen recording that ended on a still screen could finish on black.</li><li>A recording whose voice ends before its picture now plays with Studio Voice on.</li><li>A macOS permission prompt already on screen when a screen recording starts is no longer filmed.</li><li>The last frames of a Screen + Camera recording could show the screen without the camera.</li><li>The first frame of an HDR recording could come out too bright or too dark in an export.</li><li>Green Screen&apos;s edge could slip for a single frame.</li><li>Blur Background, Portrait Lighting and Green Screen now line up on camcorder recordings with wide or narrow pixels. Effects made earlier stay until made again.</li><li>After a cut, a clip plays at its own volume from its start.</li><li>An export with Match loudness on no longer distorts where several loud sounds overlap.</li><li>Clicking a word in the script highlights that word, not the one before it, and clicking a word&apos;s end moves the playhead to that word too.</li><li>Captions turned on from the chat keep your project&apos;s caption look, and captions you had hidden come back.</li><li>A video export that can&apos;t go ahead because Green Screen failed says so before asking where to save.</li><li>A message pointing you to the missing-file notice now brings that notice back.</li><li>A caption box switched off and on again keeps the colour you chose.</li><li>A smoothed jump cut could show one garbled frame. Rooster makes your smoothed cuts again once.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/peterjduffy/rooster-releases/releases/download/v1.15.4/Rooster-1.15.4.dmg" length="46925687" type="application/octet-stream" sparkle:edSignature="NuhqjjoDuZVdiDZWvVRqPVVly1XGYJf11lj3wsWQzj1t1ASYwjPgSkUjyofGZ9auYl75pqofKEZ3wUZq/voeBA==" />
+    </item>
+    <item>
       <title>Rooster 1.15.3</title>
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
       <sparkle:version>75</sparkle:version>
