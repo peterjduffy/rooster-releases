@@ -6,6 +6,24 @@
     <description>Updates for Rooster, the Mac video editor.</description>
     <language>en</language>
     <item>
+      <title>Rooster 1.15.5</title>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <sparkle:version>77</sparkle:version>
+      <sparkle:shortVersionString>1.15.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>Rooster 1.15.5 lets you talk to the chat. Press the microphone in its box, speak, and your words appear there to fix or send. Your speech becomes text on your Mac.</p>
+        <p>A title you ask for in the chat now looks like a title: large and bold, clear of your face and captions where there is room. Correcting a sentence in the script no longer spoils its captions.</p>
+        <h3>New</h3>
+        <ul><li>A microphone in the chat&apos;s box takes your request by voice. The chat needs macOS 27.</li><li>Drag any side or corner of a text box on the canvas to resize it. The words wrap again and the letters keep their size.</li><li>In Adjust, type an exact Size, Width or Height for a text box, and exact sizes for shapes, arrows and lines. The sliders are still there.</li><li>Settings has a Licence &amp; Email tab for your plan, key, subscription and email, where you can now change that email.</li></ul>
+        <h3>Improved</h3>
+        <ul><li>Title cards are large and bold with no box, unless your project&apos;s text look sets its own. They keep clear of heads and captions where there is room.</li><li>Claude Opus 5.6 is now the recommended Claude model in the chat. Opus 5.5 is still in the list, and any other model you picked stays.</li><li>The chat box&apos;s controls sit on one line, and Send shows before you type.</li><li>Diagnostics in Settings is now Privacy, with a shorter account of what is sent and the full list one click away.</li><li>Settings now has the recorder&apos;s options too: transcribe when recording ends, Studio Voice when recording ends, and where recordings are saved.</li><li>Settings &gt; AI names each connected app only once.</li><li>Cursor is no longer offered in Settings &gt; AI. A Cursor connection you already made keeps working.</li><li>An empty project offers each way to start once: import, record or type.</li><li>A softer orange across the app, and quieter lane colours on the timeline.</li></ul>
+        <h3>Fixed</h3>
+        <ul><li>Correcting a few words of a sentence could turn it into one long caption, then seconds with none. Choosing a style again in Captions puts an affected project right.</li><li>At its default pace, Improve no longer offers a rewritten sentence&apos;s own speech as a long pause.</li><li>The caret in a text box on the canvas could sit half a space away from its letter.</li><li>Words you undid in the chat&apos;s box could still be sent.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/peterjduffy/rooster-releases/releases/download/v1.15.5/Rooster-1.15.5.dmg" length="47136682" type="application/octet-stream" sparkle:edSignature="R5P30G8nOWhQMWp8JyEc2CjYYDChpH6JqXaX3+nbvTCCD1bWhztqEwak/w04bnhGyT9D6qkrWRasJScP6s28BQ==" />
+    </item>
+    <item>
       <title>Rooster 1.15.4</title>
       <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
       <sparkle:version>76</sparkle:version>
