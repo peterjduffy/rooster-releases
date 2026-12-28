@@ -6,6 +6,24 @@
     <description>Updates for Rooster, the Mac video editor.</description>
     <language>en</language>
     <item>
+      <title>Rooster 1.15.6</title>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <sparkle:version>78</sparkle:version>
+      <sparkle:shortVersionString>1.15.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>Rooster 1.15.6 lets you do far more of an edit by asking. On Claude or ChatGPT, the chat can turn on Eye Contact, add music, make the video vertical, put in transitions and export the file. Apart from looping a video, the new requests need one of those two, on macOS 27.</p>
+        <p>Any B-roll video can now loop, too, and an effect&apos;s strength opens right under its switch in Improve.</p>
+        <h3>New</h3>
+        <ul><li>Ask the chat for Eye Contact, Green Screen, Blur Background, Portrait Lighting, Skin Smoothing or Uplighting, for the whole video or one scene.</li><li>Ask for music or a sound effect from an audio file in your project, a change of volume, or a faster or slower B-roll or music clip.</li><li>Ask for a vertical, square, 4:5 or landscape video, a warmer or brighter picture, a crop, or a closer view.</li><li>Ask for transitions between scenes, a fade at the start or end, or your Brand Kit.</li><li>Ask the chat to export a video, sound, transcript or subtitle file. Press Export and it is saved to Downloads.</li><li>Loop or freeze any B-roll video with empty time after it, in Adjust or by asking the chat. Or drag its right edge past the end to loop it.</li><li>AI apps connected to Rooster can make these edits too, and can start an effect with the project closed.</li></ul>
+        <h3>Improved</h3>
+        <ul><li>In Improve, an arrow beside a picture effect&apos;s switch opens its strength or edge, and the picture follows as you drag a strength.</li><li>Improve says when an effect is on in only some scenes, and in how many.</li><li>With nothing selected, Adjust no longer lists the effects a second time. Switch them on in Improve.</li><li>Blurring what you mark with Annotate now works with your own Claude or OpenAI key too.</li><li>Annotate has a crosshair, a finer line and a tooltip that shows sooner.</li><li>The Export sheet has the video&apos;s settings on the left, and the thumbnail, subtitles, description and chapters on the right, with plainer labels.</li><li>The title bar shows more of a long project name.</li><li>Rooster&apos;s sheets use its own near-black main button, and deleting a project asks in one of them.</li></ul>
+        <h3>Fixed</h3>
+        <ul><li>An intro over your opening words now starts with the video when you speak within three seconds, not after that silence.</li><li>When one request to the chat both cut and blurred, the blur could miss part of a clip.</li><li>A short video covering a scene with you in the corner could vanish from behind you before the scene ended.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/peterjduffy/rooster-releases/releases/download/v1.15.6/Rooster-1.15.6.dmg" length="48003571" type="application/octet-stream" sparkle:edSignature="ym8L3sZC/OhATyNfweY1dMgfN4+BxTEIG8K1eqTj9oUA6SytN0FWHPT+dkrbjp3nPUed5JEmRShP7D4SOSAqAQ==" />
+    </item>
+    <item>
       <title>Rooster 1.15.5</title>
       <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
       <sparkle:version>77</sparkle:version>
