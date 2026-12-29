@@ -6,6 +6,24 @@
     <description>Updates for Rooster, the Mac video editor.</description>
     <language>en</language>
     <item>
+      <title>Rooster 1.15.7</title>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <sparkle:version>79</sparkle:version>
+      <sparkle:shortVersionString>1.15.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>Rooster 1.15.7 finds more of the lines you said again. Remove retakes now also catches a passage you broke off and started over, even when you ran straight on without a pause.</p>
+        <p>With the chat on Claude or ChatGPT, on macOS 27, it also looks for lines you said again in other words. To do that, opening Improve or asking the chat to remove retakes sends the words of your edited script to Anthropic or OpenAI, but not your video or its sound. With an API key, each check is billed to it.</p>
+        <h3>New</h3>
+        <ul><li>With the chat on Claude or ChatGPT, Remove retakes also finds lines said again in other words, and can take a line you repeated on purpose off the list.</li></ul>
+        <h3>Improved</h3>
+        <ul><li>Remove retakes finds more passages you tried two or more times, with or without a pause between the tries, and keeps the last one you got through.</li><li>When a video ends on a try that stops mid-sentence, Remove retakes can now cut it and keep the fuller one before it.</li><li>An earlier run-through you have already cut into by hand is now offered as a retake, in the stretches either side of your cut.</li></ul>
+        <h3>Fixed</h3>
+        <ul><li>When a second run-through at the end of a video stopped short, Remove retakes could cut the fuller one before it.</li><li>A retake containing a word you had corrected into two words could be missed.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/peterjduffy/rooster-releases/releases/download/v1.15.7/Rooster-1.15.7.dmg" length="48227396" type="application/octet-stream" sparkle:edSignature="UjWAgsmaG/3Ue2BI2AwpLewfbeUWVJdgWvQ1ULR/O+z3tgPbGJCZnd4u0FzQ2/KZl9uw23KjIcwU/xqL+B2lDA==" />
+    </item>
+    <item>
       <title>Rooster 1.15.6</title>
       <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
       <sparkle:version>78</sparkle:version>
