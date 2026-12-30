@@ -6,6 +6,24 @@
     <description>Updates for Rooster, the Mac video editor.</description>
     <language>en</language>
     <item>
+      <title>Rooster 1.15.8</title>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <sparkle:version>80</sparkle:version>
+      <sparkle:shortVersionString>1.15.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>Rooster 1.15.8 makes layers easier to find on the timeline. Every picture and video shows its name, layers from different scenes share rows, and you can drag one onto another to change which is in front.</p>
+        <p>With the chat on Claude, or on your ChatGPT account, Write now asks it for your title, description and chapters. The words of your edited script are sent to Anthropic or OpenAI when you press it, but not your video or its sound. With an API key, each write is billed to it.</p>
+        <h3>New</h3>
+        <ul><li>Claude, or ChatGPT on your account, can write the title, description and chapters.</li><li>Drag a layer onto another on the timeline to change which one is in front. This replaces dragging a clip to another row.</li></ul>
+        <h3>Improved</h3>
+        <ul><li>Pictures and videos on the timeline show their file&apos;s name, and a looping video carries a badge.</li><li>Layers from different scenes share rows on the timeline, and the row you need scrolls into view when you select a layer or move the playhead onto it.</li><li>Slow it to fit, for a video shorter than its scene, is now also under Loop in Adjust.</li><li>Messages about removed layers, a video shorter than its scene and Green Screen now stand on the canvas instead of over the script.</li><li>If ChatGPT or Claude cannot write your title and description, Rooster keeps the ones you had, or writes them on this Mac where Apple Intelligence is available.</li><li>Restoring an earlier version now asks in a window that matches the rest of Rooster.</li><li>Cutting and undoing take a little less work, most of all in long videos.</li></ul>
+        <h3>Fixed</h3>
+        <ul><li>If the window you were recording closed before you pressed Record or Resume, Rooster could record your whole screen. It now tells you, and keeps what a paused take had.</li><li>When the text in a frame you marked for the chat could not be read, the chat now says so instead of saying it could not tell.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/peterjduffy/rooster-releases/releases/download/v1.15.8/Rooster-1.15.8.dmg" length="48334279" type="application/octet-stream" sparkle:edSignature="bR0iCj4ir1Yg++2pr6LaPSjGWBSjx7YG5ejytqqkKjHadgBCKGEH07aIrtvCRRniNZY8A3nXtaTX4nPzGKw+Bw==" />
+    </item>
+    <item>
       <title>Rooster 1.15.7</title>
       <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
       <sparkle:version>79</sparkle:version>
