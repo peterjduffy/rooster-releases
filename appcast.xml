@@ -6,6 +6,24 @@
     <description>Updates for Rooster, the Mac video editor.</description>
     <language>en</language>
     <item>
+      <title>Rooster 1.16.0</title>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <sparkle:version>81</sparkle:version>
+      <sparkle:shortVersionString>1.16.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>Rooster 1.16.0 can package a whole video in a design style. Pick Editorial from Style in the chat&apos;s box and press Send. Claude or ChatGPT chooses the moments and the words, and Rooster draws the graphics, timed to what you say. Look over what it offers, press Apply, and one Undo takes them all off.</p>
+        <p>Packaging needs macOS 27, a landscape video with a transcript, and your own Claude or ChatGPT account, not an API key added to Rooster. Anthropic or OpenAI gets your script, up to 48 stills of the video and the frames under its graphics, with what you typed and what your Mac can say about the picture in words. Your recording and its sound are never sent. The box names the script, stills and frames before you press Send.</p>
+        <h3>New</h3>
+        <ul><li>Style, the easel in the chat&apos;s box, puts Editorial&apos;s graphics across a landscape video. It can&apos;t package a vertical or square video yet, or a project kept from AI apps.</li><li>Before you apply a package, the chat shows pictures of some of the graphics, what to check and what it left out.</li><li>Package Again puts the style back in the box. A new package replaces every Editorial graphic already on the video, even ones added by hand, except on a locked layer.</li><li>A package counts towards your Claude or ChatGPT plan&apos;s limits. If Claude Code or Codex is signed in to a pay-as-you-go account, not a plan, that account is billed.</li><li>Add Editorial&apos;s nine graphics by hand: Callout, Side list, Steps, Statement, Chart, Comparison, Full-page list, Chapter and End card.</li></ul>
+        <h3>Improved</h3>
+        <ul><li>Graphics takes the place of Elements: a gallery opened from the chat&apos;s box or the View menu, or from the rail on macOS 26.</li><li>The chat&apos;s model and thinking level have a line of their own under the box.</li><li>Intro and Outro are no longer offered: use Title card and End card in Graphics. Any already in a project still play and export, and you can remove them.</li></ul>
+        <h3>Fixed</h3>
+        <ul><li>An animated graphic at the start of a 23.976, 29.97 or 59.94 fps video could show about half its frames one frame late. It now moves on time.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/peterjduffy/rooster-releases/releases/download/v1.16.0/Rooster-1.16.0.dmg" length="49910025" type="application/octet-stream" sparkle:edSignature="gjj0HhkiD6IxNgqil3UGK2V921ddP1mxja9ZsXG3dbkhkIAmQQawyw0q/tkkDEJeyQl8/9uI19mTZ2XYl0AFCA==" />
+    </item>
+    <item>
       <title>Rooster 1.15.8</title>
       <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
       <sparkle:version>80</sparkle:version>
