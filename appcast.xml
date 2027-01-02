@@ -6,6 +6,24 @@
     <description>Updates for Rooster, the Mac video editor.</description>
     <language>en</language>
     <item>
+      <title>Rooster 1.16.1</title>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <sparkle:version>82</sparkle:version>
+      <sparkle:shortVersionString>1.16.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>Rooster 1.16.1 can package a phone video in a design style, as well as a widescreen one, and the style can be your own: your colours, fonts and corners, started from your website, a picture or your Brand Kit. Pick a style in the chat&apos;s box and press Send. The graphics go on the video when they are ready, and one Undo takes them off.</p>
+        <p>Only widescreen and 9:16 videos can be packaged so far. A 4:5 or square video can&apos;t be yet, and neither can a 4:3 one, which 1.16.0 did package. Packaging still needs macOS 27, a transcript and your own Claude or ChatGPT account. It sends your script and stills of the video, never your recording or its sound.</p>
+        <h3>New</h3>
+        <ul><li>Package a 9:16 video. Graphics keep their words clear of where phone apps put buttons and text, and a card with no room by the speaker fills the frame.</li><li>Packaging a 9:16 video moves captions you haven&apos;t placed up, in two smaller lines, clear of the apps&apos; own text. Bold Highlight captions stay put.</li><li>Where your face is low, those captions go to the top, or stay put if another face is there. They come down only while a full-page graphic fully covers you.</li><li>New Style… makes a design style of your own, started from a website, a picture or your Brand Kit: Editorial&apos;s nine graphics in your colours, fonts and corners.</li><li>Settings &gt; Brand Kit lists the styles you made, to edit, duplicate or delete. A video you packaged keeps its own copy.</li><li>Fill from Website, in Settings &gt; Brand Kit, reads one page on your Mac for your colours, font and logo. You choose what to keep before anything is saved.</li><li>Edit in Rooster, on a video or audio file&apos;s right-click menu in Finder, makes a project from it.</li></ul>
+        <h3>Improved</h3>
+        <ul><li>A package goes on the video without a separate Apply. The reply lists each kind of graphic with its times, and what to check.</li><li>If Claude or ChatGPT stops partway through a package, the graphics checked by then are added, and the reply says it was cut short.</li><li>Before you press Send, the chat&apos;s box says what will happen, what will be sent and how many style graphics will be replaced.</li><li>A package&apos;s layer is named after its style, such as Editorial graphics, with tips that say what its eye and padlock do.</li><li>Style graphics you add by hand are laid out for the video&apos;s shape, square and 4:5 included.</li><li>On a 9:16 video, Show Safe Areas shades the left edge and a bigger right-hand column, and the Logo buttons keep clear of both.</li></ul>
+        <h3>Fixed</h3>
+        <ul><li>A side list, steps or callout could cut off a line when its lines came in out of order. New ones show every line.</li><li>A design style&apos;s text now breaks into the same lines in the preview and in an export of a widescreen video at any size.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/peterjduffy/rooster-releases/releases/download/v1.16.1/Rooster-1.16.1.dmg" length="50788788" type="application/octet-stream" sparkle:edSignature="0Z3x1zUbpliM9Jeo/geOYNnnf5JTCcIwzFORMnBQbT9tFVQMui0HC6yl40wvp7DSW8y2MtIPO0rNJU932TH1CQ==" />
+    </item>
+    <item>
       <title>Rooster 1.16.0</title>
       <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
       <sparkle:version>81</sparkle:version>
